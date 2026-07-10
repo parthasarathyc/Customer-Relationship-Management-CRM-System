@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* ========================================
+   GLOBAL BOX-SIZING AND RESPONSIVE FIX
+   ======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========================================
+   TEXTFIELD & INPUT OVERFLOW FIX
+   Fix text overflow in input/select elements
+   to prevent breaking layout on mobile
+   ======================================== */
+
+/* Text truncation for text inputs */
+.MuiOutlinedInput-root input {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Text truncation for select inputs */
+.MuiOutlinedInput-root .MuiOutlinedInput-input {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Dialog content overflow prevention */
+.MuiDialog-container .MuiDialogContent-root {
+  overflow-x: hidden;
+}
+
+/* Prevent flex items from exceeding parent width */
+.MuiDialogContent-root > * {
+  min-width: 0;
+}
+
+/* Custom scrollbar for some containers if needed */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(156, 163, 175, 0.5);
+  border-radius: 20px;
+}
+
+/* Hide sidebar scrollbar */
+.MuiDrawer-paper {
+  overflow-y: auto;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.MuiDrawer-paper::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Hide table horizontal scrollbar */
+.MuiTableContainer-root {
+  overflow-x: auto;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.MuiTableContainer-root::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Global button color - Brown theme */
+.MuiButton-contained {
+  background-color: #3e2929 !important;
+}
+
+.MuiButton-contained:hover {
+  background-color: #2d1f1f !important;
+}
+
+/* Global button size consistency */
+.MuiButton-root {
+  padding: 8px 22px !important;
+  font-size: 0.875rem !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+/* Global page scroll behavior */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  overflow: visible;
+}
+
+/* Hide scrollbars globally but keep scrolling enabled */
+html,
+body,
+#root,
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none; /* Chrome, Safari, Edge */
+}
